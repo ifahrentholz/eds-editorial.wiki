@@ -43,17 +43,17 @@ A set of modular files was used for configuring and building web applications us
 
 > `export default defineConfig(() => {`
 
->   `generateBlockEntries();`
+>   > `generateBlockEntries();`
 
->   `generateIconNameType();`
+> >   `generateIconNameType();`
 
->   `const { mainTsPath, mainScssPath } = config;`
+> >   `const { mainTsPath, mainScssPath } = config;`
 
 >   `return {`
 
->     `main: mainTsPath,`
+> >    ` `main: mainTsPath,``
 
->     `styles: mainScssPath,`
+> `>     `styles: mainScssPath,``
 
 >   `};`
 
