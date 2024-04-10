@@ -28,7 +28,7 @@ A set of modular files was used for configuring and building web applications us
 
 `const getBlockEntry = (blockName: string, fileType: string): string | null => {`
 
-  `const filePath = resolve(__dirname, ``src/blocks/${blockName}/${blockName}.${fileType}`);``
+  `const filePath = resolve(__dirname,` src/blocks/${blockName}/${blockName}.${fileType}`);`
 
   `return existsSync(filePath) ? filePath : null;`
 
