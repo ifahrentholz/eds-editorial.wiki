@@ -15,7 +15,8 @@ These configuration files provide a structured setup for building the project us
 > <img width="687" alt="Screenshot 2024-04-10 at 15 28 09" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/ff329e02-b5b5-4ed9-87b0-cb6ea3403152">
 
 
-* **vite.config.ts:** This file plays a pivotal role in the build process by configuring the Vite build tool. Leveraging the helper functions from vite.helpers.ts, it dynamically adjusts the application building process according to the settings defined in config.ts. It fetches paths and block names from the src folder and passes them as input to Vite. Vite then leverages this input to bundle the compiled files and chunks efficiently into the dist folder, ensuring optimized and streamlined deployment of the application.
+* **vite.config.ts:** Defines the configuration options for the Vite build. The paths to the TypeScript and CSS files are extracted from an external configuration file (config.ts). These paths are then resolved relative to the current directory and added to the inputOptions of the Vite configuration object.
+The name of every block is extracted with the help of a helper function from vite.helpers.ts and also added to the inputOptions. 
 
 
 > <img width="688" alt="Screenshot 2024-04-10 at 15 20 06" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/b18a8042-3372-4f90-93b3-d090d5ed3e60">
