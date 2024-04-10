@@ -1,3 +1,4 @@
+![image](https://github.com/ifahrentholz/eds-editorial/assets/156672452/5689c813-7ed9-4c63-b17f-bc76b75b05a3)
 The Sidekick Library serves as an extension for AEM Sidekick, enabling developers to create plugins for content authors. Among its features is a built-in blocks plugin designed to showcase a comprehensive list of available blocks.
 
 ## Setup
