@@ -1,0 +1,17 @@
+## **Description**
+
+A set of modular files was used for configuring and building web applications using Vite.
+
+## **Features**
+
+* Dynamic configuration:
+* * Utilized the config.ts file to flexibly adjust application settings such as source file paths and icon types.
+* Building with Vite:
+* * Facilitated the application building process by using helper functions in the vite.helpers.ts file, allowing for dynamic generation of block entries and icon type definitions.
+
+## **File Structure**
+
+* **config.ts:** Contains the definition of the Config interface and application configuration, including source file paths and other settings.
+* **vite.helpers.ts:** Houses helper functions for generating block entries and icon type definitions, utilizing data from the config.ts file.
+* **vite.config.ts:** Configured the Vite build tool, leveraging helper functions in the vite.helpers.ts file to adjust the application building process according to settings defined in config.ts.
+
