@@ -13,17 +13,17 @@ A set of modular files was used for configuring and building web applications us
 
 * **config.ts:** Contains the definition of the Config interface and application configuration, including source file paths and other settings.
 
-`export interface Config {`
+> `export interface Config {`
 
-  `mainTsPath: string;`
+>   `mainTsPath: string;`
 
-`}`
+> `}`
 
-`export const config: Config = {`
+> `export const config: Config = {`
 
-  `mainTsPath: 'src/main.ts',`
+>   `mainTsPath: 'src/main.ts',`
 
-`};`
+> `};`
 * **vite.helpers.ts:** Houses helper functions for generating block entries and icon type definitions, utilizing data from the config.ts file.
 
 `const getBlockEntry = (blockName: string, fileType: string): string | null => {`
