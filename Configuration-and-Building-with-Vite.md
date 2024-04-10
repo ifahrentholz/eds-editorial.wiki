@@ -26,12 +26,12 @@ A set of modular files was used for configuring and building web applications us
 `};`
 * **vite.helpers.ts:** Houses helper functions for generating block entries and icon type definitions, utilizing data from the config.ts file.
 
-`const getBlockEntry = (blockName: string, fileType: string): string | null => {
+``const getBlockEntry = (blockName: string, fileType: string): string | null => {`
 
-  const filePath = resolve(__dirname, `src/blocks/${blockName}/${blockName}.${fileType}`);
+  `const filePath = resolve(__dirname, `src/blocks/${blockName}/${blockName}.${fileType}`);`
 
-  return existsSync(filePath) ? filePath : null;
+  `return existsSync(filePath) ? filePath : null;`
 
-};`
+`};``
 * **vite.config.ts:** Configured the Vite build tool, leveraging helper functions in the vite.helpers.ts file to adjust the application building process according to settings defined in config.ts.
 
