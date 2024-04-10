@@ -23,7 +23,5 @@ minifyHTML
 plugin is conditionally added for production builds to minify HTML literals.
 
 
-> <img width="688" alt="Screenshot 2024-04-10 at 15 20 06" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/b18a8042-3372-4f90-93b3-d090d5ed3e60">
-
-
+> <img width="685" alt="Screenshot 2024-04-10 at 19 43 20" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/bb92bbf6-0817-42c2-956c-26c0ff6c1c39">
 
