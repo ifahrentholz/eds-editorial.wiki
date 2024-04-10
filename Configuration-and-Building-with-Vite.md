@@ -19,12 +19,11 @@ These configuration files provide a structured setup for building the project us
 The paths to the TypeScript and CSS files are extracted from an external configuration file (config.ts). These paths are then resolved relative to the current directory and added to the inputOptions of the Vite configuration object.
 The name of every block and icons is extracted with the help of a helper function from vite.helpers.ts and also added to the inputOptions.  The output files are directed to the dist folder as the output directory. 
 
-Additionally, the
-minifyHTML
-plugin is conditionally added for production builds to minify HTML literals.
 
 > <img width="688" alt="Screenshot 2024-04-10 at 15 20 06" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/b18a8042-3372-4f90-93b3-d090d5ed3e60">
 
 
-
+Additionally, the
+minifyHTML
+plugin is conditionally added for production builds to minify HTML literals.
 
