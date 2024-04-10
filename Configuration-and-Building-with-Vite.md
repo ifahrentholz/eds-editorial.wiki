@@ -51,7 +51,7 @@ A set of modular files was used for configuring and building web applications us
 
 >   `return {`
 
->    ` `main: mainTsPath,``
+>   `` main: mainTsPath,``
 
 >    `` styles: mainScssPath,``
 
