@@ -1,4 +1,4 @@
-Welcome to the eds-editorial wiki!
+Welcome to the EDS Boilerplate wiki!
 
 Table of contents:
 1. [Configuration and Building with Vite](https://github.com/ifahrentholz/eds-editorial/wiki/Configuration-and-Building-with-Vite)
