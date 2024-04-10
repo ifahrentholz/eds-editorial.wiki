@@ -1,6 +1,6 @@
 ## **Description**
 
-A set of modular files consisting of config.ts, vite.helpers.ts, and vite.config.ts is used for configuring and building web applications using the Vite tool. These configuration files provide a structured setup for building the project using Vite, encompassing various aspects such as TypeScript compilation, SCSS processing, asset management, and minification.
+These configuration files provide a structured setup for building the project using Vite, encompassing various aspects such as TypeScript compilation, SCSS processing, asset management, and minification.
 
 
 ## **File Structure**
