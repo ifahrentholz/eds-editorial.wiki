@@ -19,5 +19,8 @@ A set of modular files was used for configuring and building web applications us
 * **vite.config.ts:** This file plays a pivotal role in the build process by configuring the Vite build tool. Leveraging the helper functions from vite.helpers.ts, it dynamically adjusts the application building process according to the settings defined in config.ts. It fetches paths and block names from the src folder and passes them as input to Vite. Vite then leverages this input to bundle the compiled files and chunks efficiently into the dist folder, ensuring optimized and streamlined deployment of the application.
 
 
+<img width="688" alt="Screenshot 2024-04-10 at 15 20 06" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/b18a8042-3372-4f90-93b3-d090d5ed3e60">
+
+
 
 
