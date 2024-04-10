@@ -8,7 +8,7 @@ A set of modular files was used for configuring and building web applications us
 * **config.ts:** Sets the paths for the files to be compiled.
 
 
-<img width="711" alt="Screenshot 2024-04-10 at 15 25 33" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/916a5c49-f8e3-4823-b7eb-4224b7d281c8">
+> <img width="711" alt="Screenshot 2024-04-10 at 15 25 33" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/916a5c49-f8e3-4823-b7eb-4224b7d281c8">
 
 
 
