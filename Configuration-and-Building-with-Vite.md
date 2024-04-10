@@ -36,7 +36,9 @@ A set of modular files was used for configuring and building web applications us
 * **vite.config.ts:** Configured the Vite build tool, leveraging helper functions in the vite.helpers.ts file to adjust the application building process according to settings defined in config.ts.
 
 > `import { defineConfig } from 'vite';`
+
 > `import { generateBlockEntries, generateIconNameType } from './vite.helpers';`
+
 > `import { config } from './config.ts';`
 
 > `export default defineConfig(() => {`
