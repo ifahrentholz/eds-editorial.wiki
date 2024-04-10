@@ -11,7 +11,7 @@ A set of modular files was used for configuring and building web applications us
 
 ## **File Structure**
 
-* **config.ts:** Contains the definition of the Config interface and application configuration, including source file paths and other settings.
+* **config.ts:** Sets the paths for the files to be compiled.
 
  > `export interface Config {`
 
