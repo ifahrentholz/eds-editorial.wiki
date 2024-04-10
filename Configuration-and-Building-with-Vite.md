@@ -6,6 +6,8 @@ A set of modular files was used for configuring and building web applications us
 ## **File Structure**
 
 * **config.ts:** Sets the paths for the files to be compiled.
+<img width="127" alt="Screenshot 2024-04-10 at 15 13 08" src="https://github.com/ifahrentholz/eds-editorial/assets/72079771/99991ac3-ab7d-49da-91cd-e330e15a3767">
+
 
 * **vite.helpers.ts:** Houses helper functions for generating block entries and icon type definitions, utilizing data from the config.ts file.
 
