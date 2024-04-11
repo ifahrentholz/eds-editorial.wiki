@@ -22,5 +22,7 @@ Sample renderIcon() function:
 In the above example, the renderIcon() function takes two arguments: icon and cssClasses. 
 It then creates a custom HTML <icon-component> element, which is used to render icons, and passes it the appropriate css classes and the name of the icon, which will be passed as a parameter to the renderIcon() function.
 
+In this case, our icon parameter is set to 'building-storefront', and for cssClasses, it's 'icon-wc'.
+
 
 
