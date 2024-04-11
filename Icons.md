@@ -6,7 +6,7 @@ As you can see in the posted image below, on the left ( highlighted in blue ) is
 
 ![Screenshot 2024-04-11 at 09 54 40](https://github.com/ifahrentholz/eds-editorial/assets/72079771/a70ec720-06f5-41bf-b75d-2ba18479d6e1)
 
-Then in our project we create a block named features and in it we create a template for our table.  
+Then in our project we create a block named 'features' and in it we create a template for our table.  
 
 ![Screenshot 2024-04-11 at 10 02 57](https://github.com/ifahrentholz/eds-editorial/assets/72079771/c7991ac8-1519-4c0a-a4b2-ddb16a3a1111)
 
