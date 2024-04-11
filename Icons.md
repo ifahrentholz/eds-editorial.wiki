@@ -27,4 +27,6 @@ In this case, our icon parameter is set to 'building-storefront', and for cssCla
 ## **icon-overview**
 
 
+## **Transfer icon to 'dist' **
+
 
