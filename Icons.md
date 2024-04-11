@@ -24,8 +24,6 @@ It then creates a custom HTML <icon-component> element, which is used to render 
 
 In this case, our icon parameter is set to 'building-storefront', and for cssClasses, it's 'icon-wc'.
 
-## **icon-overview**
-
 
 ## **Transfer icon to 'dist'**
 
