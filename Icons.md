@@ -4,7 +4,8 @@ Based on the example below, you can see how the icons were implemented in the pr
 
 As you can see in the posted image below, on the left ( highlighted in blue ) is the name of the icon, which as input will be passed on. 
 
-![Screenshot 2024-04-11 at 09 54 40](https://github.com/ifahrentholz/eds-editorial/assets/72079771/900b8afd-ba20-45c1-a5d7-6d2362f261df)
+![Screenshot 2024-04-11 at 13 04 30](https://github.com/ifahrentholz/eds-editorial/assets/72079771/e9e0459d-8dc9-4dbd-9c73-d7dd234f2c8e)
+
 
 
 Then in our project we create a block named 'features' and in it we create a template for our table.  
@@ -22,14 +23,14 @@ Sample renderIcon() function:
 In the above example, the renderIcon() function takes two arguments: icon and cssClasses. 
 It then creates a custom HTML <icon-component> element, which is used to render icons, and passes it the appropriate css classes and the name of the icon, which will be passed as a parameter to the renderIcon() function.
 
-In this case, our icon parameter is set to 'building-storefront', and for cssClasses, it's 'icon-wc'.
+In this case, our icon parameter is set to 'angle-down', and for cssClasses, it's 'icon-wc'.
 
 
 ## **Transfer icon to 'dist'**
 
-The name of the icon, 'building-storefront', is passed as a parameter to the renderIcon() function in our project.
-When you build your project, Vite analyzes the source files and detects that you are using an icon named 'building-storefront'. Based on this, Vite generates the appropriate JavaScript code for this icon.
-The generated JavaScript code for the 'building-storefront' icon is placed in the corresponding JavaScript file, which will be saved in the dist/__chunks__/ folder.
+The name of the icon, 'angle-down', is passed as a parameter to the renderIcon() function in our project.
+When you build your project, Vite analyzes the source files and detects that you are using an icon named 'angle-down'. Based on this, Vite generates the appropriate JavaScript code for this icon.
+The generated JavaScript code for the 'angle-down' icon is placed in the corresponding JavaScript file, which will be saved in the dist/__chunks__/ folder.
 
 ![Screenshot 2024-04-11 at 13 02 43](https://github.com/ifahrentholz/eds-editorial/assets/72079771/995c5522-f1d1-4097-b8a3-aeb4a6355e40)
 
