@@ -1,1 +1,1 @@
-This is text
+Based on the example below, you can see how the icons were implemented in the project.
