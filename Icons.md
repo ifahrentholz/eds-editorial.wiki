@@ -12,5 +12,5 @@ Then in our project we create a block named 'features' and in it we create a tem
 
 
 
-## ** Function renderIcon()**
+## **Function renderIcon()**
 
