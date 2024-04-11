@@ -15,7 +15,7 @@ Then in our project we create a block named 'features' and in it we create a tem
 
 ## **Function renderIcon()**
 
-
+Sample renderIcon() function: 
 ![Screenshot 2024-04-11 at 10 15 59](https://github.com/ifahrentholz/eds-editorial/assets/72079771/37e3d580-08a8-491b-9a6c-2687137ef846)
 
 
