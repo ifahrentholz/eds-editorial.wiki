@@ -35,7 +35,7 @@ The generated JavaScript code for the "angle down" icon is placed in the corresp
 
 ![Screenshot 2024-04-11 at 13 02 43](https://github.com/ifahrentholz/eds-editorial/assets/72079771/995c5522-f1d1-4097-b8a3-aeb4a6355e40)
 
-In addition, each time an icon is compiled, an icon/types.ts file is automatically generated. 
+
 
 
 
