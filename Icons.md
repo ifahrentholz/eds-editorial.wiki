@@ -27,4 +27,8 @@ In this case, our icon parameter is set to 'building-storefront', and for cssCla
 
 ## **Transfer icon to 'dist'**
 
+The name of the icon, 'building-storefront', is passed as a parameter to the renderIcon() function in your project.
+When you build your project, Vite analyzes the source files and detects that you are using an icon named 'building-storefront'. Based on this, Vite generates the appropriate JavaScript code for this icon.
+The generated JavaScript code for the 'building-storefront' icon is placed in the corresponding JavaScript file, which will be saved in the dist/__chunks__/ folder.
+
 
