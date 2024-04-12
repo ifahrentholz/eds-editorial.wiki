@@ -16,8 +16,12 @@ Implements three load functions for the different loading phases:
 * Decorates sections, blocks, buttons and icons.
 * Sets body on visible.
 
+<img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/aea4b445-082e-445a-befe-d7180b852b98" width="700" />
+
 `loadLazy`:
 * Loads everything that doesn't need to be delayed (blocks, header, footer, css, fonts).
+
+<img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/14a3ba8e-9b34-441f-a7bf-ccbcf91854fd" width="700" />
 
 `loadDelayed`:
 * Loads everything that happens a lot later, without impacting the user experience.
@@ -36,8 +40,12 @@ Implements two load functions for the different loading phases: `loadEager` and 
 * Calls the `decorateBlocks` function of the blockService.
 * Sets body on visible.
 
+<img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/c79f512b-6757-4911-bfc0-3b4c0fc308c6" width="700" />
+
 `loadLazy`:
 * Loads everything that doesn't need to be delayed (blocks, css, fonts).
+
+<img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/bd26f1b8-5dad-4fa4-84bc-89bd01fd2d99" width="700" />
 
 ### block.service.ts
 Decorates all blocks.
