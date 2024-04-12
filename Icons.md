@@ -28,10 +28,11 @@ In this case, our icon parameter is set to 'angle-down', and for cssClasses, it'
 
 ## **Transfer icon to 'dist'**
 
-The name of the icon, "angle-down," is passed as a parameter to the renderIcon() function in our project.
-When compiling the icon project, icon/types.ts is automatically generated, adding the name of our icon.
-Vite then analyzes the source files and detects that you are using an icon named "angle down." Based on this, Vite generates the appropriate JavaScript code for this icon.
-The generated JavaScript code for the "angle down" icon is placed in the corresponding JavaScript file, which will be saved in the "dist/__chunks__/" folder.
+
+
+The name of the icon, "angle-down," is passed as a parameter to the renderIcon() function in our project. When compiling the icon project, icon/types.ts is generated automatically, adding the name of our icon. Vite then analyzes the source files and detects that you are using an icon named "angle down." Based on this, Vite generates the appropriate JavaScript code for this icon. The generated JavaScript code for the "downward angle" icon is placed in the corresponding JavaScript file in the form of an SVG, which will be saved in the folder "dist/chunks/" .
+
+Translated with DeepL.com (free version)
 
 ![Screenshot 2024-04-11 at 13 02 43](https://github.com/ifahrentholz/eds-editorial/assets/72079771/995c5522-f1d1-4097-b8a3-aeb4a6355e40)
 
