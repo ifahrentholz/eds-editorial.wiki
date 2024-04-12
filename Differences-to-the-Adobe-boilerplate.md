@@ -5,6 +5,8 @@ The main build process and configuration of the page is implemented in two files
 Sets up the page environment and starts RUM sampling. 
 Contains the `buildBlock` function, loading functions like `loadBlock`, `loadCSS` and `loadScript` as well as decorating functions like `decorateSections` and `decorateBlock`.
 
+<img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/3d82e4e2-817e-4b4e-b228-c3fea468f852" width="700" />
+
 ### scripts.js
 Implements three load functions for the different loading phases:
 
