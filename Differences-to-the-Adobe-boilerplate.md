@@ -34,6 +34,7 @@ Implements three load functions for the different loading phases:
 
 Entrypoint is the `src/main.ts` file, the main build process and configuration of the page though is implemented in the `src/app` folder. Once the document is in ready state `interactive` or `complete`, an instance of the HLX class is initialised.
 
+### index.ts
 The HLX class is found in the `src/app/index.ts` file and contains functions for every loading phase. Each function is called one after the other during initialisation.
 
 <img src="https://github.com/ifahrentholz/eds-editorial/assets/156672452/e8f25c7f-0ed0-43cf-a9e6-754ea9d03ed7" width="300" />
